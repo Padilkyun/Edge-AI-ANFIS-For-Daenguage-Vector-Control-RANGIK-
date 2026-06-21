@@ -1,0 +1,4 @@
+numpy>=1.24
+joblib>=1.3
+folium>=0.15
+rich>=13.0
